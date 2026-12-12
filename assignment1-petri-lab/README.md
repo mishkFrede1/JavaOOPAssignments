@@ -31,12 +31,12 @@ java -cp out Main
 
 Main Program Output
 
-![Main program output](docs/screenshots/results1.png)
-![Main program output](docs/screenshots/results2.png)
+![Main program output](docs/screenshots/results1.PNG)
+![Main program output](docs/screenshots/results2.PNG)
 
 PetriTests Output
 
-![PetriTests output](docs/screenshots/tests.png)
+![PetriTests output](docs/screenshots/tests.PNG)
 
 All tests should pass with 0 failures.
 
