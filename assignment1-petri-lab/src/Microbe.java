@@ -22,6 +22,50 @@ public class Microbe {
         this(name, species, 50, 1.0);
     }
 
+    
+    public String getName() {
+        return name;
+    }
+
+    public String getSpecies() {
+        return species;
+    }
+
+    public int getEnergy() {
+        return energy;
+    }
+
+    public double getSize() {
+        return size;
+    }
+
+    public int getGeneration() {
+        return generation;
+    }
+
+    public boolean isAlive() {
+        return alive;
+    }
+
+   
+    public boolean setName(String name) {
+        if(name == null || name.isBlank()) {
+            return false;
+        }
+
+        this.name = name;
+        return true;
+    }
+
+    public boolean setSize(double size) {
+        if(!(size >= 0.5 && size <= 10.0)) {
+            return false;
+        }
+
+        this.size = size;
+        return true;
+    }
+
 
     public boolean eat(int food) {
         if(!alive || food <= 0) {
